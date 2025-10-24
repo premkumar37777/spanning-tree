@@ -1,4 +1,4 @@
--import streamlit as st
+import streamlit as st
 import heapq
 import pandas as pd
 
@@ -91,3 +91,4 @@ if st.button("🚀 Run Energy Simulation"):
     st.metric("⚡ Network Efficiency", f"{round(100 - (total_cost / (total_solar + total_battery) * 100), 2)}%")
 
     st.caption(f"Sensor Type: {sensor_type}")
+
